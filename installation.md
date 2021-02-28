@@ -1,3 +1,10 @@
+# 一、Docker方式安装
+
+```
+docker run -d -p 9297:9297 -e GPDB_DATA_SOURCE_URL=postgres://gpadmin:password@10.17.20.11:5432/postgres?sslmode=disable inrgihc/greenplum-exporter:latest 
+```
+
+# 二、Centos7下rpm包安装
 
 ## 1、下载软件安装包
 
